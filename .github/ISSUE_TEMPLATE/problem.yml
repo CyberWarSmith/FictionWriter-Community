@@ -1,0 +1,22 @@
+name: Something does not work
+description: Tell us what happened. Please do not include your story.
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. **Do not paste your manuscript, notes, an API key or a picture that shows them.** An invented example is best."
+  - type: textarea
+    id: did
+    attributes: { label: What did you do?, description: Step by step, from opening FictionWriter }
+    validations: { required: true }
+  - type: textarea
+    id: happened
+    attributes: { label: What happened, and what did you expect? }
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes: { label: "The report from Settings, Report a problem", render: text }
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options: [{ label: There is no story text, key or private detail in this report, required: true }]

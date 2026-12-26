@@ -1,0 +1,15 @@
+name: I tried an AI connection
+description: Tell us which service or model worked, or did not.
+body:
+  - type: input
+    id: service
+    attributes: { label: Service or program, and model }
+    validations: { required: true }
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked?
+      options: [{ label: Listing the models }, { label: The made-up sentence in the test }, { label: Drafting a scene }, { label: A table read }]
+  - type: textarea
+    id: notes
+    attributes: { label: Anything we should know, description: "Please leave out story text and your key." }

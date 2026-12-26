@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.env*
+*.key
+*.log
+*.docx
+*.zip
+*.exe
+# A library must never be added to this repository.
+.fictionwriter/
